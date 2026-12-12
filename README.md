@@ -3,9 +3,9 @@
 Production-deployed industrial diagnostics agent built with **FastAPI**, **Pydantic**, **Gemini 3.5 Flash**, and **Scikit-Learn** on **Google Cloud Run**.
 
 ## Live Endpoints
-* **Service Root:** https://run.app
-* **Interactive Docs:** https://run.app
-* **Health Check:** https://run.app
+* **Service Root:** https://pump-agent-api-293895080530.us-central1.run.app/
+* **Interactive Docs:** https://pump-agent-api-293895080530.us-central1.run.app/docs
+* **Health Check:** https://pump-agent-api-293895080530.us-central1.run.app/health
 
 ## Architecture Overview
 ```mermaid
