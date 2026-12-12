@@ -1,0 +1,4 @@
+pump_id,vibration_mm_s,temperature_c,status
+PUMP-101,8.4,88.5,degraded
+PUMP-102,1.2,62.0,normal
+PUMP-103,6.9,91.2,warning
