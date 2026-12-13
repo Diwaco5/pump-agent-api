@@ -4,9 +4,9 @@ An autonomous, production-deployed industrial diagnostics agent built with FastA
 Instead of a single prompt-response wrapper, this service operates as a typed state-machine loop that inspects industrial pump telemetry (vibration_mm_s, temperature_f, pressure_psi, flow_rate_gpm), runs predictive failure inference using a trained .joblib model stored in Google Cloud Storage, and autonomously schedules maintenance tickets.
 
 ## Live Endpoints
-* **Service Root:** https://run.app
-* **Interactive Docs:** https://run.app
-* **Health Check:** https://run.app
+* **Service Root:** https://pump-agent-api-293895080530.us-central1.run.app/
+* **Interactive Docs:** https://pump-agent-api-293895080530.us-central1.run.app/docs
+* **Health Check:** https://pump-agent-api-293895080530.us-central1.run.app/health
 
 ## Architecture Overview
 ```mermaid
